@@ -3,7 +3,7 @@ import random
 import vk_api
 from vk_api.bot_longpoll import VkBotLongPoll, VkBotEventType
 
-TOKEN = "vk1.a.8MZAVJfgFnkAl259n8UsvTKxfQ1_A8muCFh1MUsHOvOl-RhI2KlfU9t-IJ_npLhoRRKl24ObO449MYNHOrqQppdxRuKAMpxjiIArbSdBxwc9pEoqlbsnoexBsAfB5VAKDThGXCzgaFezhBbhRNM9PscPX9pxKdhyM05qO1co6zZt2plK6YQjfFB6iS3JSVeBmuCuB8ipX-VJiGEsZxmdzA"
+TOKEN = os.getenv("TOKEN")
 GROUP_ID = 244684726
 
 vk_session = vk_api.VkApi(token=TOKEN)
